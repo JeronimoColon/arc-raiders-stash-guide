@@ -1,0 +1,7965 @@
+{
+  "Acoustic Guitar": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Adrenaline Shot": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Medical Bag",
+      "Medical Cart",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Raider Cache",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Supply Drop",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Medical Waste Bin",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Advanced ARC Powercell": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Comet",
+      "Leaper",
+      "Rocketeer",
+      "Sentinel",
+      "Vaporizer",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Worn Backpack",
+      "ARC Assessor (Close Scrutiny)",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Advanced Electrical Components": {
+    "arc": [
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "Fuse Box",
+      "Generator",
+      "Junction Box",
+      "Android",
+      "Antenna Mast",
+      "Coffee Machine",
+      "Floodlight Tower",
+      "Highway Antenna",
+      "Large Vent Unit",
+      "Road Barrier Power Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Transformer",
+      "Vent Unit",
+      "ARC Assessor (Close Scrutiny)"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "East Launch Tower (Spaceport)"
+    ]
+  },
+  "Advanced Mechanical Components": {
+    "arc": [
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "Car",
+      "Bus",
+      "Utility Truck",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Rover",
+      "Street Sweeper"
+    ]
+  },
+  "Agave": {
+    "search": [
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Agave Juice": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Air Freshener": {
+    "loose": [
+      "Maintenance Wing (Blue Gate)",
+      "Funicular (Sandbox) (Stella Montis)"
+    ]
+  },
+  "Alarm Clock": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Alien Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Amplification Module Mk. I": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Amplification Module Mk. II": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Amplification Module Mk. III": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Amplification Module Mk. IV": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Amplification Module Mk. V": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Angled Grip I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Angled Grip II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Angled Grip II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Angled Grip III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Angled Grip III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Antiseptic": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Medical Bag",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Hospital (Buried City)"
+    ]
+  },
+  "Anvil": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Anvil Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Apricot": {
+    "search": [
+      "Apricot Tree",
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Arcade Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "ARC Alloy": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Bully",
+      "Comet",
+      "Fireball",
+      "Firefly",
+      "Hornet",
+      "Leaper",
+      "Pop",
+      "Rocketeer",
+      "Sentinel",
+      "Shredder",
+      "Skulker",
+      "Snitch",
+      "Spotter",
+      "Tick",
+      "Turret",
+      "Vaporizer",
+      "Wasp",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Worn Backpack",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "ARC Reclaimer",
+      "Baron Husk",
+      "Deforester Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "ARC Circuitry": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Rocketeer",
+      "Vaporizer",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Worn Backpack",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "Harvester",
+      "Wasp Husk",
+      "Baron Husk"
+    ]
+  },
+  "ARC Conductive Coupler": {
+    "search": [
+      "Emperor Payload (Redirection)",
+      "Fallen Emperor"
+    ],
+    "arc": [
+      "Rocketeer",
+      "Leaper"
+    ]
+  },
+  "ARC Coolant": {
+    "arc": [
+      "ARC Surveyor",
+      "Comet",
+      "Fireball",
+      "Pop",
+      "Sentinel",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "ARC Data Module": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Harvester"
+    ]
+  },
+  "ARC Flex Rubber": {
+    "arc": [
+      "Bastion",
+      "Bombardier",
+      "Leaper",
+      "Sentinel",
+      "Tick",
+      "Vaporizer",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Archive Desk Lamp": {
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "ARC Insulated Coupler": {
+    "search": [
+      "Emperor Payload (Redirection)",
+      "Fallen Emperor"
+    ],
+    "arc": [
+      "Matriarch"
+    ]
+  },
+  "ARC Motion Core": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Leaper",
+      "Rocketeer",
+      "Sentinel",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Worn Backpack",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "Harvester"
+    ]
+  },
+  "ARC Performance Steel": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Hornet",
+      "Leaper",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "ARC Plated Coupler": {
+    "search": [
+      "Emperor Payload (Redirection)",
+      "Fallen Emperor"
+    ]
+  },
+  "ARC Powercell": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Bully",
+      "Comet",
+      "Fireball",
+      "Firefly",
+      "Hornet",
+      "Leaper",
+      "Pop",
+      "Rocketeer",
+      "Sentinel",
+      "Shredder",
+      "Skulker",
+      "Snitch",
+      "Spotter",
+      "Tick",
+      "Turret",
+      "Vaporizer",
+      "Wasp",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "Worn Backpack",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Reclaimer",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "ARC Synthetic Resin": {
+    "arc": [
+      "Firefly",
+      "Hornet",
+      "Sentinel",
+      "Shredder",
+      "Snitch",
+      "Spotter",
+      "Turret",
+      "Wasp",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk",
+      "Deforester Husk"
+    ]
+  },
+  "ARC Thermo Lining": {
+    "arc": [
+      "Comet",
+      "Fireball",
+      "Pop",
+      "Sentinel",
+      "Shredder",
+      "Snitch",
+      "Spotter",
+      "Tick",
+      "Turret",
+      "Wasp",
+      "ARC Turbine",
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Assessor (Close Scrutiny)",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Arpeggio": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Assessor Matrix": {
+    "search": [
+      "ARC Assessor"
+    ]
+  },
+  "Assorted Seeds": {
+    "search": [
+      "Industrial Lockers",
+      "Seed Vault",
+      "Shop Fridge",
+      "Crate Cart",
+      "Fridge",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Bandage": {
+    "search": [
+      "Medical Lockers",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Medical Bag",
+      "Raider Cache",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Supply Drop",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Banjo": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Bantam": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Barricade Kit": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Barricade Kit Blueprint": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Bastion Cell": {
+    "arc": [
+      "Bastion"
+    ]
+  },
+  "Battered Paperback": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Volcanic Rock"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Battery": {
+    "search": [
+      "Computer",
+      "Worn Backpack",
+      "Information Terminal",
+      "Tape Drive",
+      "Android",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "East Launch Tower (Spaceport)",
+      "Port Authority Building (Riven Tides)"
+    ]
+  },
+  "Bettina": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Bettina Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Bicycle Pump": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Suitcase",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Binoculars": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Blaze Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Blaze Grenade Blueprint": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Lab Machine",
+      "Pressure Monitor",
+      "Rover",
+      "Shipping Container Drawer",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Blaze Grenade Trap": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Bloated Tuna Can": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Blue Gate Cellar Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Blue Gate Communication Tower Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Blue Gate Confiscation Room Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Blue Gate Village Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Blue Light Stick": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Blue Light Stick Blueprint": {
+    "search": [
+      "First Aid Locker",
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Security Crate",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Security Camera",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Truck Scanner",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Bobcat": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Bobcat Blueprint": {
+    "search": [
+      "First Wave Raider Cache (Hurricane)"
+    ]
+  },
+  "Bombardier Cell": {
+    "arc": [
+      "Bombardier"
+    ]
+  },
+  "Breathtaking Snow Globe": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Shop Shelf",
+      "Industrial Lockers",
+      "Suitcase",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Broken Flashlight": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Security Camera",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Gate Approach (Security) (Blue Gate)"
+    ]
+  },
+  "Broken Guidance System": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Broken Handheld Radio": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Security Camera",
+      "Crate Cart",
+      "Time Clock"
+    ]
+  },
+  "Broken Taser": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Security Camera"
+    ]
+  },
+  "Bully Fragmenter": {
+    "search": [
+      "ARC Courier",
+      "Harvester"
+    ],
+    "arc": [
+      "Bully"
+    ]
+  },
+  "Bureau Desk Lamp": {
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Buried City Hospital Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Buried City JKV Employee Access Card": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Buried City Residential Master Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Buried City Town Hall Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Burletta": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Burned ARC Circuitry": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "Harvester"
+    ]
+  },
+  "Burnt-Out Candles": {
+    "search": [
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Bathroom Cabinet",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ]
+  },
+  "Cable Stripper": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bathroom Cabinet",
+      "Shipping Container Drawer",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Volcanic Rock",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Calculator": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Volcanic Rock",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "East Launch Tower (Spaceport)"
+    ]
+  },
+  "Camera Lens": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Security Camera",
+      "Truck Scanner",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin"
+    ]
+  },
+  "Candleberries": {
+    "search": [
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Candle Holder": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Canister": {
+    "search": [
+      "Filing Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Canto Blueprint": {
+    "search": [
+      "First Wave Raider Cache (Hurricane)"
+    ]
+  },
+  "Cat Bed": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Chemicals": {
+    "arc": [
+      "Firefly"
+    ],
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Car",
+      "Security Crate",
+      "Lab Workbench",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Utility Truck",
+      "Crate Cart",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Museum Crate",
+      "Seed Vault",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Fuel Control (Spaceport)"
+    ]
+  },
+  "Coffee Pot": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Closet",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Combat Mk. 3 (Aggressive) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Combat Mk. 3 (Flanking) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Comet Igniter": {
+    "arc": [
+      "Comet"
+    ]
+  },
+  "Compensator I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Compensator II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Compensator II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Compensator III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Compensator III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Complex Gun Parts": {
+    "arc": [
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Medical Lockers",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Medical Waste Bin",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Complex Gun Parts Blueprint": {
+    "search": [
+      "First Aid Locker",
+      "Security Crate",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Coolant": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Cooling Coil": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Lab Machine",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Cooling Fan": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Data Storage Unit",
+      "Comms Console",
+      "Android",
+      "Analog Display",
+      "Fax Machine",
+      "Information Terminal",
+      "Switchgear Panel",
+      "Tape Drive"
+    ],
+    "loose": [
+      "Business Center (Stella Montis)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Cracked Bioscanner": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Research & Administration (Administration Medical Bay) (Dam Battlegrounds)"
+    ]
+  },
+  "Crash Mat": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Crude Explosives": {
+    "arc": [
+      "Comet",
+      "Fireball",
+      "Pop"
+    ],
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Tool Trolley",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Crumpled Plastic Bottle": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Business Center (Stella Montis)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Damaged ARC Motion Core": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "Harvester",
+      "Baron Husk"
+    ]
+  },
+  "Damaged ARC Powercell": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "Harvester",
+      "Baron Husk"
+    ]
+  },
+  "Damaged Fireball Burner": {
+    "arc": [
+      "Fireball"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Damaged Heat Sink": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Analog Display",
+      "Comms Console",
+      "Data Storage Unit",
+      "Fax Machine",
+      "Information Terminal",
+      "Switchgear Panel",
+      "Tape Drive"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Station Office (Blue Gate)"
+    ]
+  },
+  "Damaged Hornet Driver": {
+    "arc": [
+      "Hornet"
+    ]
+  },
+  "Damaged Rocketeer Driver": {
+    "search": [
+      "Rocketeer Husk"
+    ]
+  },
+  "Damaged Tick Pod": {
+    "arc": [
+      "Tick"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Damaged Wasp Driver": {
+    "arc": [
+      "Wasp"
+    ],
+    "search": [
+      "ARC Courier",
+      "Wasp Husk"
+    ]
+  },
+  "Dam Controlled Access Zone Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Dam Control Tower Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Dam Staff Room Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Dam Surveillance Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Dam Testing Annex Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Dart Board": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Dead Flowers": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Deadline": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Defibrillator": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Defibrillator Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Deflated Football": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Suitcase",
+      "Wardrobe",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Degraded ARC Rubber": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Desk Lamp": {
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Differential Microphone": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Diving Goggles": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Dockmaster's Detector": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Dog Collar": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Dolabra Blueprint": {
+    "search": [
+      "ARC Assessor"
+    ]
+  },
+  "Doodly Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Door Blocker": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Dried-Out ARC Resin": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Duct Tape": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Bench Drawer",
+      "Stacking Box",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Durable Cloth": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Medical Bag",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Hospital (Buried City)"
+    ]
+  },
+  "Electrical Components": {
+    "arc": [
+      "Rocketeer",
+      "Vaporizer"
+    ],
+    "search": [
+      "Fuse Box",
+      "Generator",
+      "Electrical Cabinet",
+      "Junction Box",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Floodlight Tower",
+      "Highway Antenna",
+      "Large Vent Unit",
+      "Road Barrier Power Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Transformer",
+      "Vent Unit"
+    ]
+  },
+  "Emperor Gateway Conduit Blueprint": {
+    "search": [
+      "Emperor Payload"
+    ]
+  },
+  "Emperor Modulator": {
+    "search": [
+      "Fallen Emperor"
+    ]
+  },
+  "Empty Wine Bottle": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Fridge",
+      "Stacking Box",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Energy Clip": {
+    "arc": [
+      "Vaporizer"
+    ]
+  },
+  "Epoxy Bucket": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Trash Bin",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Equalizer Blueprint": {
+    "search": [
+      "Harvester"
+    ]
+  },
+  "Exodus Modules": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Worn Backpack",
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Exodus Technical Handbook": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Street Bin",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Volcanic Rock",
+      "Trash Bin",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Expired Pasta": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Fridge",
+      "Trash Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Expired Respirator": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Research & Administration (Administration Medical Bay) (Dam Battlegrounds)"
+    ]
+  },
+  "Explosive Compound": {
+    "arc": [
+      "Comet",
+      "Leaper"
+    ],
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Tool Trolley",
+      "Shipping Container Drawer",
+      "Grenade Tube"
+    ]
+  },
+  "Explosive Mine": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Explosive Mine Blueprint": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Lab Machine",
+      "Pressure Monitor",
+      "Rover",
+      "Shipping Container Drawer",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Extended Barrel I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Barrel II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Barrel II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Barrel III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Barrel III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Light Mag I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Light Mag II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Light Mag II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Light Mag III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Light Mag III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Medium Mag I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Medium Mag II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Medium Mag II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Medium Mag III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Medium Mag III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Shotgun Mag I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Shotgun Mag II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Shotgun Mag II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Extended Shotgun Mag III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Extended Shotgun Mag III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Fabric": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Museum Crate",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Faded Photograph": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Familiar Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Fancy Plate": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Business Center (Stella Montis)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Ferro": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Fertilizer": {
+    "search": [
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Film Reel": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Fine Wristwatch": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Fireball Burner": {
+    "arc": [
+      "Fireball"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Firecracker": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Firefly Burner": {
+    "arc": [
+      "Firefly"
+    ]
+  },
+  "Fireworks Box": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Flame Spray": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Flashy Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Flow Controller": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Fluted Rotor Core": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Frequency Modulation Box": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Fried Motherboard": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Analog Display",
+      "Comms Console",
+      "Data Storage Unit",
+      "Fax Machine",
+      "Information Terminal",
+      "Switchgear Panel",
+      "Tape Drive"
+    ]
+  },
+  "Frigate Diagnostic Node": {
+    "search": [
+      "ARC Frigate"
+    ]
+  },
+  "Frigate Inductor": {
+    "search": [
+      "ARC Frigate"
+    ]
+  },
+  "Frosty Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Fruit Mix": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Frying Pan": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Closet",
+      "Trash Bin",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Garlic Press": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Cafe Counter",
+      "Dumpster",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Fridge",
+      "Trash Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Business Center (Stella Montis)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Gas Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Gas Grenade Trap": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Gas Mine": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Geiger Counter": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Gentle Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Great Mullein": {
+    "search": [
+      "Worn Backpack",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Green Light Stick": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Green Light Stick Blueprint": {
+    "search": [
+      "First Aid Locker",
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Security Crate",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Security Camera",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Truck Scanner",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Hairpin": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Hand Drill": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Headphones": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Heavy Ammo": {
+    "arc": [
+      "Sentinel"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Ammo Box",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Heavy Fuze Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Heavy Gun Parts": {
+    "arc": [
+      "Bombardier",
+      "Rocketeer",
+      "Vaporizer"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Medical Lockers",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Waste Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ]
+  },
+  "Heavy Gun Parts Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Heavy Shield": {
+    "search": [
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Herbal Bandage": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Horizontal Grip": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Hornet Driver": {
+    "arc": [
+      "Hornet"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Household Cleaner": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Hullcracker": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Humidifier": {
+    "search": [
+      "Industrial Lockers",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Dumpster",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Railyard (Pendola Pass)"
+    ]
+  },
+  "Ice Cream Scooper": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Shop Shelf",
+      "Wardrobe",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Closet",
+      "Trash Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Il Toro": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Il Toro Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Impure ARC Coolant": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Industrial Battery": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shipping Container Drawer",
+      "Air Compressor",
+      "Fuel Silo",
+      "Street Sweeper"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Industrial Charger": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Industrial Magnet": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Insulation Roll": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Ion Sputter": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Jolt Mine": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Jolt Mine Blueprint": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Lab Machine",
+      "Pressure Monitor",
+      "Rover",
+      "Shipping Container Drawer",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Jupiter Blueprint": {
+    "search": [
+      "Harvester"
+    ]
+  },
+  "Kettle": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Kinetic Converter": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Laboratory Reagents": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Research & Administration (Administration Medical Bay) (Dam Battlegrounds)"
+    ]
+  },
+  "Lance's Mixtape (5th Edition)": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Laser Level": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Launcher Ammo": {
+    "arc": [
+      "ARC Turbine",
+      "Bombardier",
+      "Rocketeer"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Ammo Box",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache",
+      "Rocketeer Husk"
+    ]
+  },
+  "Leaper Pulse Unit": {
+    "arc": [
+      "Leaper"
+    ]
+  },
+  "Lemon": {
+    "search": [
+      "Lemon Tree",
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "\"Leviathan's Crown\" Ship Model": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Old Town (High-Tier Equipment) (Buried City)"
+    ]
+  },
+  "Light Ammo": {
+    "arc": [
+      "Turret",
+      "Wasp"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Ammo Box",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache",
+      "Wasp Husk"
+    ]
+  },
+  "Light Bulb": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Car",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Air Compressor",
+      "Fuel Silo",
+      "Rover",
+      "Street Sweeper",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock"
+    ]
+  },
+  "Light Gun Parts": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Medical Lockers",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Waste Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Grenade Tube"
+    ]
+  },
+  "Light Gun Parts Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Light Impact Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Light Shield": {
+    "search": [
+      "Raider Cache",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Lightweight Stock": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Lightweight Stock Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Li'l Smoke Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Looting Mk. 3 (Safekeeper) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Looting Mk. 3 (Survivor) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Lure Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Lure Grenade Trap": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Magnet": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Worn Backpack",
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Magnetic Accelerator": {
+    "arc": [
+      "Matriarch",
+      "Queen"
+    ],
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Magnetron": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Mask Fragment": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Matriarch Reactor": {
+    "arc": [
+      "Matriarch"
+    ]
+  },
+  "Mechanical Components": {
+    "arc": [
+      "ARC Surveyor",
+      "Bastion",
+      "Bombardier",
+      "Leaper",
+      "Shredder"
+    ],
+    "search": [
+      "Car",
+      "Bus",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Rover",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Medium Ammo": {
+    "arc": [
+      "Bastion",
+      "Hornet"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Ammo Box",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Medium Gun Parts": {
+    "arc": [
+      "ARC Turbine",
+      "Bastion",
+      "Sentinel"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Medical Lockers",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Waste Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Grenade Tube"
+    ]
+  },
+  "Medium Gun Parts Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Medium Shield": {
+    "search": [
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Metal Brackets": {
+    "search": [
+      "Car",
+      "Junction Box",
+      "Bus",
+      "Antenna Mast",
+      "Button Panel",
+      "Electrical Cabinet",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Large Vent Unit",
+      "SOS Booth",
+      "Transformer",
+      "Vent Unit",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Rover",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Metal Parts": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Server Rack",
+      "Car",
+      "Computer",
+      "Tool Trolley",
+      "Button Panel",
+      "Electrical Cabinet",
+      "Fuse Box",
+      "Transformer",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Utility Truck",
+      "Lab Machine",
+      "Shipping Container Drawer",
+      "Data Storage Unit",
+      "Information Terminal",
+      "Tape Drive",
+      "Crate Cart",
+      "Security Camera",
+      "Truck Scanner",
+      "Seed Vault",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Fuel Control (Spaceport)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Microscope": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Mini Centrifuge": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Mini Pump": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Volcanic Rock",
+      "Closet",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Station Office (Blue Gate)",
+      "Railyard (Technological Electrical) (Pendola Pass)"
+    ]
+  },
+  "Mod Components": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Car",
+      "Security Crate",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Street Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Grenade Tube"
+    ],
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "East Launch Tower (Spaceport)"
+    ]
+  },
+  "Moss": {
+    "search": [
+      "Worn Backpack",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Motor": {
+    "search": [
+      "Car",
+      "Bus",
+      "Rover",
+      "Street Sweeper",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Maintenance Wing (Blue Gate)",
+      "Checkpoint (Riven Tides)"
+    ]
+  },
+  "Mountaineer's Detector": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "MRI Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Mushroom": {
+    "search": [
+      "Mushrooms",
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Music Album": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Music Box": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Muzzle Brake I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Muzzle Brake II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Muzzle Brake II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Muzzle Brake III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Muzzle Brake III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Noisemaker": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Number Plate": {
+    "search": [
+      "Car",
+      "Bus"
+    ],
+    "loose": [
+      "Maintenance Wing (Blue Gate)",
+      "Checkpoint (Riven Tides)"
+    ]
+  },
+  "Oil": {
+    "search": [
+      "Car",
+      "Bus",
+      "Worn Backpack",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Rover",
+      "Street Sweeper",
+      "Utility Truck"
+    ],
+    "loose": [
+      "Fuel Control (Spaceport)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Olives": {
+    "search": [
+      "Olive Tree",
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Osprey": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Osprey Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Medical Bag",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Padded Stock": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Padded Stock Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Painted Box": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Museum Crate",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Old Town (Pendola Pass)",
+      "Business Center (Cultural Archives) (Stella Montis)"
+    ]
+  },
+  "Patrol Car Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Pendola Pass Observatory Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Pendola Pass Old Town Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Pendola Pass Railyard Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Pendola Pass Train Station Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Photoelectric Cloak": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Planks": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Plastic Parts": {
+    "search": [
+      "Security Locker",
+      "First Aid Locker",
+      "Server Rack",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Computer",
+      "Security Crate",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Closet",
+      "Fridge",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Data Storage Unit",
+      "Information Terminal",
+      "Tape Drive",
+      "Museum Crate",
+      "Seed Vault",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Playing Cards": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Pneumatic Actuator": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Polluted Air Filter": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Pop Trigger": {
+    "arc": [
+      "Pop"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Portable TV": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Dumpster"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Poster Of Natural Wonders": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Pottery": {
+    "search": [
+      "Crate Cart",
+      "Time Clock",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Power Bank": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Port Authority Building (Riven Tides)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Power Cable": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Port Authority Building (Riven Tides)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Powered Descender": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Power Rod": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Rocket Parts",
+      "Shipping Container Drawer",
+      "Data Storage Unit",
+      "Tape Drive"
+    ],
+    "loose": [
+      "Port Authority Building (Riven Tides)",
+      "Power Generation Complex (Dam Battlegrounds)"
+    ]
+  },
+  "Pressure Regulator": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Prickly Pear": {
+    "search": [
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Processor": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Worn Backpack",
+      "Comms Console",
+      "Information Terminal",
+      "Tape Drive"
+    ]
+  },
+  "Projector": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Dumpster"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Propellant Valve Assembly": {
+    "search": [
+      "ARC Frigate",
+      "Fallen Emperor"
+    ]
+  },
+  "Pulse Mine": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Queen Reactor": {
+    "arc": [
+      "Queen"
+    ]
+  },
+  "Radio": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Dumpster",
+      "Stacking Box",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Radio Relay": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Raider Logbook": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Street Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Volcanic Rock"
+    ]
+  },
+  "Railway Lantern": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Kitchen Cabinet",
+      "Bathroom Cabinet",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Checkpoint (Riven Tides)",
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Rascal": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Rascal Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Rattler": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Recorder": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Red Coral Jewelry": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Red Light Stick": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Red Light Stick Blueprint": {
+    "search": [
+      "First Aid Locker",
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Security Crate",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Security Camera",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Truck Scanner",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Remote Control": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Dumpster"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Remote Raider Flare": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Remote Raider Flare Blueprint": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Renegade": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Resin": {
+    "search": [
+      "Tree Resin",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Ripped Safety Vest": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Checkpoint (Riven Tides)",
+      "Power Generation Complex (Dam Battlegrounds)"
+    ]
+  },
+  "Riven Tides Classified Records Keycard": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Riven Tides Crane House Keycard": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Riven Tides Hotel Keycard No. 102": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Riven Tides Hotel Keycard No. 113": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Riven Tides Hotel Keycard No. 205": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Riven Tides Secure Storage Keycard": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Rocketeer Driver": {
+    "arc": [
+      "Rocketeer"
+    ],
+    "search": [
+      "Rocketeer Husk"
+    ]
+  },
+  "Rocket Thruster": {
+    "search": [
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Port Authority Building (Riven Tides)"
+    ]
+  },
+  "Rock Salt": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Roots": {
+    "search": [
+      "Crate Cart",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Rope": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Worn Backpack",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer",
+      "Medical Cart"
+    ]
+  },
+  "Rosary": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Rotary Encoder": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Rubber Duck": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Bird Nest (Bird City)"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Rubber Pad": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Junction Box",
+      "Tool Trolley",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Electrical Cabinet",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Large Vent Unit",
+      "SOS Booth",
+      "Transformer",
+      "Vent Unit",
+      "Lab Machine",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Rubber Parts": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Car",
+      "Security Crate",
+      "Tool Trolley",
+      "Button Panel",
+      "Electrical Cabinet",
+      "Fuse Box",
+      "Transformer",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Utility Truck",
+      "Lab Machine",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Seed Vault",
+      "Museum Crate",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Fuel Control (Spaceport)"
+    ]
+  },
+  "Ruined Accordion": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Dumpster",
+      "Shipping Container Drawer",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Ruined Baton": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Shipping Container Drawer"
+    ]
+  },
+  "Ruined Handcuffs": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Security Crate",
+      "Security Camera"
+    ]
+  },
+  "Ruined Parachute": {
+    "search": [
+      "Security Locker",
+      "First Aid Locker",
+      "Security Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Port Authority Building (Riven Tides)",
+      "Rocket Assembly (Spaceport)"
+    ]
+  },
+  "Ruined Riot Shield": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Security Crate",
+      "Security Camera"
+    ]
+  },
+  "Ruined Tactical Vest": {
+    "search": [
+      "Security Locker",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Security Crate",
+      "Security Camera",
+      "Crate Cart",
+      "Time Clock"
+    ]
+  },
+  "Rusted Bolts": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Compressor Trailer",
+      "Pressure Monitor",
+      "Rover",
+      "Street Sweeper",
+      "Utility Truck",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Maintenance Wing (Blue Gate)",
+      "Checkpoint (Riven Tides)"
+    ]
+  },
+  "Rusted Gear": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Bus",
+      "Car",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Pressure Monitor",
+      "Street Sweeper",
+      "Utility Truck"
+    ],
+    "loose": [
+      "Checkpoint (Riven Tides)",
+      "Power Generation Complex (Dam Battlegrounds)"
+    ]
+  },
+  "Rusted Shut Medical Kit": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Hospital (Buried City)",
+      "Research & Administration (Administration Medical Bay) (Dam Battlegrounds)"
+    ]
+  },
+  "Rusted Tools": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Bus",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Checkpoint (Riven Tides)",
+      "Power Generation Complex (Dam Battlegrounds)"
+    ]
+  },
+  "Rusty ARC Steel": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Sample Cleaner": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Seeker Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Sensors": {
+    "arc": [
+      "ARC Surveyor",
+      "Snitch",
+      "Spotter"
+    ],
+    "search": [
+      "Server Rack",
+      "Worn Backpack",
+      "Security Camera",
+      "Truck Scanner",
+      "Android",
+      "Antenna Mast",
+      "Grenade Tube"
+    ]
+  },
+  "Sentinel Firing Core": {
+    "arc": [
+      "Sentinel"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Shaker": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Sheet Metal": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley"
+    ]
+  },
+  "Shield Recharger": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Ammo": {
+    "arc": [
+      "Shredder"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Ammo Box",
+      "Field Depot",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Choke I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Choke II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Choke II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Shotgun Choke III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Choke III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Shotgun Silencer": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shotgun Silencer Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Showstopper": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Field Depot",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Showstopper Blueprint": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Lab Machine",
+      "Pressure Monitor",
+      "Rover",
+      "Shipping Container Drawer",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Shrapnel Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Shredder Gyro": {
+    "arc": [
+      "Shredder"
+    ]
+  },
+  "Signal Amplifier": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Silencer I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Silencer I Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Silencer II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Silencer II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Silencer III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Silver Teaspoon Set": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Simple Gun Parts": {
+    "arc": [
+      "Firefly",
+      "Hornet",
+      "Sentinel",
+      "Shredder",
+      "Turret",
+      "Wasp"
+    ],
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Medical Lockers",
+      "Industrial Lockers",
+      "First Aid Locker",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Lab Console",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Waste Bin",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk"
+    ]
+  },
+  "\"Sirena Dorata\" Ship Model": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Buried Suitcase (Beachcombing)"
+    ],
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Old Town (High-Tier Equipment) (Buried City)"
+    ]
+  },
+  "Skulker Targeter": {
+    "search": [
+      "ARC Courier",
+      "Harvester"
+    ],
+    "arc": [
+      "Skulker"
+    ]
+  },
+  "Smoke Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Smoke Grenade Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Smoke Grenade Trap": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Snap Blast Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Snap Hook": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Snitch Scanner": {
+    "arc": [
+      "Snitch"
+    ]
+  },
+  "Spaceport Container Storage Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Spaceport Control Tower Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Spaceport Trench Tower Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Spaceport Warehouse Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Speaker Component": {
+    "search": [
+      "Filing Cabinet",
+      "Computer",
+      "Office Desk",
+      "Shop Shelf",
+      "Worn Backpack",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Analog Display",
+      "Fax Machine",
+      "Information Terminal",
+      "Switchgear Panel"
+    ]
+  },
+  "Spectrometer": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Spectrum Analyzer": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Spotter Relay": {
+    "arc": [
+      "Spotter"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Spring Cushion": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Office Desk",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Dumpster",
+      "Stacking Box",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Shipping Container Drawer",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Business Center (Stella Montis)"
+    ]
+  },
+  "Stable Stock I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Stable Stock II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Stable Stock II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Stable Stock III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Stable Stock III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Statuette": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Steel Cable": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Trash Bin",
+      "Warehouse Desk"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Steel Spring": {
+    "search": [
+      "Industrial Crate",
+      "Tool Trolley",
+      "Worn Backpack",
+      "Lab Machine",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Fuel Control (Spaceport)"
+    ]
+  },
+  "Stella Montis Archives Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Stella Montis Assembly Admin Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Stella Montis Medical Storage Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Stella Montis Security Checkpoint Key": {
+    "search": [
+      "Chest of Drawers",
+      "Kitchen Cabinet",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Street Bin",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Stencil Parts": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin"
+    ]
+  },
+  "Sterilized Bandage": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Stiletto": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Stitcher": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Surge Coil": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Surge Coil Blueprint": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Surge Shield Recharger": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Surveyor Vault": {
+    "arc": [
+      "ARC Surveyor"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Synthesized Fuel": {
+    "arc": [
+      "Firefly"
+    ],
+    "search": [
+      "Worn Backpack",
+      "Rocket Parts",
+      "Shipping Container Drawer",
+      "Utility Truck"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Syringe": {
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Worn Backpack",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)",
+      "Hospital (Buried City)"
+    ]
+  },
+  "Tactical Mk. 3 (Defensive) Blueprint": {
+    "arc": [
+      "ARC Surveyor"
+    ],
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Tactical Mk. 3 (Healing) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Tactical Mk. 3 (Revival) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Tactical Mk. 3 (Smoke) Blueprint": {
+    "search": [
+      "Medical Lockers",
+      "First Aid Locker",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Security Camera",
+      "Truck Scanner"
+    ]
+  },
+  "Tagging Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Tagging Grenade Blueprint": {
+    "search": [
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Tattered ARC Lining": {
+    "search": [
+      "ARC Courier",
+      "ARC Probe",
+      "ARC Parasite Pod",
+      "ARC Husk Pile",
+      "Baron Husk",
+      "Harvester",
+      "Rocketeer Husk",
+      "Wasp Husk"
+    ]
+  },
+  "Tattered Clothes": {
+    "search": [
+      "Industrial Lockers",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Museum Crate",
+      "Volcanic Rock"
+    ],
+    "loose": [
+      "Business Center (Stella Montis)",
+      "Grandioso Apartments (Buried City)"
+    ]
+  },
+  "Telemetry Transceiver": {
+    "search": [
+      "Security Locker",
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Security Crate",
+      "Lab Workbench",
+      "Office Desk",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Tempest": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Tempest Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "First Wave Raider Cache (Hurricane)",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Tether Launcher": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Thermal Shaker": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Tool Trolley",
+      "Office Desk",
+      "Shop Shelf",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Cielo Sereno Observatory (Pendola Pass)"
+    ]
+  },
+  "Thermostat": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Street Bin"
+    ]
+  },
+  "Tick Pod": {
+    "arc": [
+      "Tick"
+    ]
+  },
+  "Toaster": {
+    "search": [
+      "Kitchen Cabinet"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Torn Blanket": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Crate Cart",
+      "Time Clock",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Research & Administration (Administration Medical Bay) (Dam Battlegrounds)"
+    ]
+  },
+  "Torn Book": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Museum Crate"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Torrente": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Torrente Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Trailblazer": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Train Model": {
+    "search": [
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Old Town (Pendola Pass)"
+    ]
+  },
+  "Trigger 'Nade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Trigger 'Nade Blueprint": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Car",
+      "Tool Trolley",
+      "Bus",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Lab Machine",
+      "Pressure Monitor",
+      "Rover",
+      "Shipping Container Drawer",
+      "Street Sweeper",
+      "Utility Truck"
+    ]
+  },
+  "Tropical Duck": {
+    "search": [
+      "Bird Nest (Bird City)"
+    ]
+  },
+  "Turbine Compressor": {
+    "arc": [
+      "ARC Turbine"
+    ]
+  },
+  "Turbo Pump": {
+    "search": [
+      "Rocket Parts",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Rocket Assembly (Spaceport)",
+      "Port Authority Building (Riven Tides)"
+    ]
+  },
+  "\"Twilight Compass\" Ship Model": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Buried Suitcase (Beachcombing)"
+    ]
+  },
+  "Unusable Weapon": {
+    "search": [
+      "Security Locker",
+      "First Aid Locker",
+      "Security Crate",
+      "Security Camera",
+      "Crate Cart",
+      "Time Clock"
+    ]
+  },
+  "Vaporizer Regulator": {
+    "arc": [
+      "Vaporizer"
+    ],
+    "search": [
+      "ARC Courier"
+    ]
+  },
+  "Vase": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Lab Console",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin",
+      "Museum Crate",
+      "Bird Nest"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "\"Velocity\" Ship Model": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Buried Suitcase (Beachcombing)"
+    ]
+  },
+  "Venator": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Venator Blueprint": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "Ammo Box",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vertical Grip I": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vertical Grip II": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vertical Grip II Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Vertical Grip III": {
+    "search": [
+      "Weapon Case",
+      "Raider Cache",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vertical Grip III Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Dumpster",
+      "Fridge",
+      "Street Bin",
+      "Shop Freezer",
+      "Shop Fridge",
+      "Stacking Box",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Very Comfortable Pillow": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Medical Cabinet",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Lab Workbench",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Cash Register",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ],
+    "loose": [
+      "Grandioso Apartments (Buried City)",
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)"
+    ]
+  },
+  "Vintage Steering Wheel": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Tool Trolley",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Maintenance Wing (Blue Gate)",
+      "Funicular (Sandbox) (Stella Montis)"
+    ]
+  },
+  "Vita Shot": {
+    "search": [
+      "Medical Bag",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vita Shot Blueprint": {
+    "arc": [
+      "ARC Surveyor"
+    ],
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Vita Spray": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vita Spray Blueprint": {
+    "arc": [
+      "ARC Surveyor"
+    ],
+    "search": [
+      "Medical Lockers",
+      "Medical Cabinet",
+      "Lab Workbench",
+      "Lab Console",
+      "Medical Cart",
+      "Medical Waste Bin"
+    ]
+  },
+  "Volcanic Rock": {
+    "search": [
+      "Bird Nest",
+      "Raider Fruit Basket",
+      "Winter Fruit Basket (Cold Snap)"
+    ]
+  },
+  "Voltage Converter": {
+    "search": [
+      "Junction Box",
+      "Worn Backpack",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Electrical Cabinet",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Large Vent Unit",
+      "Road Barrier Power Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Transformer",
+      "Vent Unit"
+    ]
+  },
+  "Vulcano": {
+    "search": [
+      "Weapon Case",
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Vulcano Blueprint": {
+    "search": [
+      "First Wave Raider Cache (Hurricane)"
+    ]
+  },
+  "Wasp Driver": {
+    "arc": [
+      "Wasp"
+    ],
+    "search": [
+      "Wasp Husk"
+    ]
+  },
+  "Water Filter": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Water Pump": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Shipping Container Drawer"
+    ],
+    "loose": [
+      "Power Generation Complex (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "White Flag": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "\"Wind Sprite\" Ship Model": {
+    "search": [
+      "Industrial Lockers",
+      "Industrial Crate",
+      "Chest of Drawers",
+      "Filing Cabinet",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Office Desk",
+      "Shop Shelf",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Shelf Drawer",
+      "Trash Bin",
+      "TV Unit",
+      "Warehouse Desk",
+      "Bench Drawer",
+      "Cafe Counter",
+      "Dumpster",
+      "Stacking Box",
+      "Street Bin",
+      "Shipping Container Drawer",
+      "Crate Cart",
+      "Time Clock",
+      "Volcanic Rock",
+      "Buried Suitcase (Beachcombing)"
+    ]
+  },
+  "Wires": {
+    "search": [
+      "Server Rack",
+      "Car",
+      "Computer",
+      "Junction Box",
+      "Worn Backpack",
+      "Comms Console",
+      "Information Terminal",
+      "Tape Drive",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Electrical Cabinet",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Large Vent Unit",
+      "Road Barrier Power Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Transformer",
+      "Vent Unit",
+      "Air Compressor",
+      "Compressor Trailer",
+      "Fuel Silo",
+      "Rover",
+      "Street Sweeper",
+      "Crate Cart",
+      "Time Clock"
+    ],
+    "loose": [
+      "Hydroponic Dome Complex (Hydrodomes) (Dam Battlegrounds)",
+      "Maintenance Wing (Blue Gate)"
+    ]
+  },
+  "Wolfpack": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "Grenade Tube",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Wolfpack Blueprint": {
+    "search": [
+      "Chest of Drawers",
+      "Suitcase",
+      "Kitchen Cabinet",
+      "Wardrobe",
+      "Bathroom Cabinet",
+      "Closet",
+      "Warehouse Desk",
+      "Shelf Drawer",
+      "Fridge",
+      "Trash Bin",
+      "TV Unit"
+    ]
+  },
+  "Yank Grenade": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Yellow Light Stick": {
+    "search": [
+      "Security Locker",
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Yellow Light Stick Blueprint": {
+    "search": [
+      "First Aid Locker",
+      "Server Rack",
+      "Computer",
+      "Junction Box",
+      "Security Crate",
+      "Analog Display",
+      "Android",
+      "Antenna Mast",
+      "Button Panel",
+      "Coffee Machine",
+      "Comms Console",
+      "Data Storage Unit",
+      "Departure Board",
+      "Electrical Cabinet",
+      "Fax Machine",
+      "Floodlight Tower",
+      "Fuse Box",
+      "Generator",
+      "Highway Antenna",
+      "Information Terminal",
+      "Large Vent Unit",
+      "Phone Booth",
+      "Power Generator",
+      "Road Barrier Power Box",
+      "Security Camera",
+      "Signal Box",
+      "Solar Panel",
+      "SOS Booth",
+      "Support Pylon Box",
+      "Switchgear Panel",
+      "Tape Drive",
+      "Ticket Booth",
+      "Transformer",
+      "Truck Scanner",
+      "Vending Machine",
+      "Vent Unit"
+    ]
+  },
+  "Zipline": {
+    "search": [
+      "Raider Cache",
+      "Supply Drop",
+      "Worn Backpack",
+      "First Wave Raider Cache (Hurricane)",
+      "Frozen Raider Cache (Cold Snap)",
+      "Rigged Raider Cache"
+    ]
+  },
+  "Glitched ARC Circuitry": {
+    "arc": [
+      "Erratic Wasp",
+      "Leaper",
+      "Pop",
+      "Snitch"
+    ]
+  },
+  "Glitched ARC Light Ring": {
+    "arc": [
+      "Erratic Wasp"
+    ]
+  },
+  "Glitched ARC Phased Array": {
+    "arc": [
+      "Erratic Wasp"
+    ]
+  },
+  "Glitched ARC Power Converter": {
+    "arc": [
+      "Erratic Wasp",
+      "Fireball",
+      "Hornet",
+      "Pop"
+    ]
+  },
+  "Glitched ARC Transmitter": {
+    "arc": [
+      "Erratic Wasp",
+      "Pop"
+    ]
+  }
+}

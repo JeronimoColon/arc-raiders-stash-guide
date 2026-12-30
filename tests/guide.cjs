@@ -29,9 +29,19 @@ for(const mode of [false,true]){
  late=mode
  for(const row of data){
   openName=q.value=row[0];render()
-  assert(row[11].length>8 && body.innerHTML.includes('Where to find it</strong>'+row[11]),row[0])
+  assert(body.innerHTML.includes('Where to find it</strong>'),row[0])
+  assert(row[11].length || Object.keys(row[12]).length,row[0])
+  assert(body.innerHTML.includes(row[11]),row[0])
+  for(const list of Object.values(row[12]))for(const target of list)assert(body.innerHTML.includes(target),row[0])
  }
 }
+const lootFor=name=>data.find(r=>r[0]===name)[12]
+assert(lootFor('Bastion Cell').arc.includes('Bastion'))
+assert(lootFor('Adrenaline Shot').search.includes('Medical Lockers'))
+assert(lootFor('Electrical Components').arc.includes('Vaporizer'))
+assert(lootFor('Cooling Fan').search.includes('Server Rack'))
+assert(lootFor('Air Freshener').loose.some(x=>x.includes('Maintenance Wing')))
+assert(!lootFor('ARC Data Module').arc)
 assert(data.find(r=>r[0]==='Rusted Gear')[11].includes('industrial drawers'))
 assert(data.find(r=>r[0]==='Wolfpack Blueprint')[11].includes('Night Raid'))
 console.log('Verified sourcing notes for all items in both stages')

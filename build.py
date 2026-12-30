@@ -12,17 +12,25 @@ d = [[r[k] for k in fields] for r in items]
 names = [r['name'] for r in items]
 sources = json.loads(read('sources.json'))
 assert set(names) == set(sources)
+loot = json.loads(read('loot.json'))
+assert set(loot) <= set(names)
 for row in d:
     hint = sources[row[0]]
-    assert isinstance(hint, str) and hint.strip()
+    targets = loot.get(row[0], {})
+    assert set(targets) <= {'arc', 'search', 'loose'}
+    assert hint.strip() or targets
+    for values in targets.values():
+        assert isinstance(values, list) and values and len(values)==len(set(values))
+        assert all(isinstance(v,str) and v.strip() for v in values)
     row.append(html.escape(hint, quote=False))
+    row.append({k:[html.escape(v, quote=False) for v in values] for k,values in targets.items()})
 ids = [r['icon'] for r in items]
 hist = json.loads(read('holds.json'))
 assert len(set(names)) == len(names) and set(hist) <= set(names)
 icons=read('icons.css')
 assert all('.ic%d{' % i in icons for i in set(ids))
 rows=[];letters=[]
-for i,(n,c,r,price,z,y,res,action,note,goals,f,source) in enumerate(d):
+for i,(n,c,r,price,z,y,res,action,note,goals,f,source,targets) in enumerate(d):
  late=max(res,hist.get(n,[0])[0]);early=late+sum(goals.values())
  l=re.sub('[^A-Za-z]','',n)[0].upper();anchor=''
  if l not in letters:letters.append(l);anchor=' id="jump'+l+'"'
@@ -32,7 +40,7 @@ for i,(n,c,r,price,z,y,res,action,note,goals,f,source) in enumerate(d):
  rows.append(f'<tr{anchor}><td><div class=identity><span class="tile {"bp" if bp else r}"><span class="art ic{pic}"></span>{tag}</span><span>{html.escape(n)}<span class=cat>{c}</span></span></div></td><td>{early}</td><td>{late}</td><td><span class="tag {action}">{action}</span></td></tr>')
 basic='<div id=basic><p><b>Quick reference · 600 items</b><br>Keep the quantity in your stage column. The last column applies to extras. Learn each blueprint before selling duplicates. Early includes all goals. Both include optional holds.</p><p>For search, filters and saved progress, <a href="./">open the interactive guide in Safari</a>.</p>'+''.join(f'<a href="#jump{l}">{l}</a>' for l in letters)+'<table><thead><tr><th>Item</th><th>Early</th><th>Late</th><th>Extras</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
 
-release='2.2.0'
+release='2.3.0'
 s=read('index.html').replace('{{VERSION}}',release)
 for f in ['style.css','guide.js','setup.js']:
     s=s.replace('{{'+f+'}}',read(f))

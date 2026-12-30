@@ -35,3 +35,9 @@ main{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
 .panel .source{clear:both;margin:10px 0;padding:8px 12px;border-left:3px solid #77e3ba;background:#122126;line-height:1.5;text-align:left}
 .panel .source strong{display:block;color:#83eac4;margin-bottom:3px}
+
+.source .lootLine{margin:4px 0;overflow-wrap:anywhere}
+.source .lootLine b{color:#ffe083;margin-right:5px}
+.source details{margin:3px 0}
+.source summary{color:#b5d6e5;cursor:pointer;line-height:2}
+.source .lootLine~.lootNote{border-top:1px solid #344750;padding-top:6px;margin-top:6px;color:#c9d7df}
