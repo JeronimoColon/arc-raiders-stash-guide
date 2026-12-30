@@ -1,0 +1,5 @@
+.DS_Store
+.env*
+Stash-progress*.json
+*.log
+__pycache__/

@@ -1,0 +1,23 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="stash-build" content="BUILD"><meta name="theme-color" content="#10171c">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Stash Guide">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" href="./icon-192.png"><title>ARC Raiders • Stash guide</title>
+<style>{{style.css}}</style>
+<main><header><div><small><i></i>ARC RAIDERS / FIELD REFERENCE</small><h1>Stash guide</h1></div><button id="offlineStatus" aria-live="polite" aria-controls="setup" onclick="document.getElementById('setup').open=!document.getElementById('setup').open">Checking offline copy…</button></header>
+<details id="setup"><summary>iPhone setup &amp; progress backup · R2</summary>
+<p>In Safari, tap Share → Add to Home Screen. Turn on Open as Web App if shown and tap Add. Open Stash Guide from your Home Screen while online. Wait for <b>✓ Offline ready</b> in that window before going offline.</p>
+<p id="offlineInfo" role="status">Checking the app and all embedded icons…</p><button hidden id="retryCache">Retry offline setup</button>
+<p>Progress stays on this device. If your Home Screen app starts fresh, export your progress from the original browser and import it here. Keep a backup before clearing website data.</p>
+<button id="exportSave">Export progress</button> <label>Import progress<input type="file" id="progressFile" accept=".json,application/json"></label>
+<p id="progressMessage" role="status"></p></details>
+<details><summary>How to read the numbers &amp; adjust your progress</summary>
+<p><b>Early</b> adds the suggested everyday reserve to all unchecked workshop, Scrappy, quest, Outpost and Trophy Display costs. This is a full planning total. You can turn items in as you go. Tap an item and check off a completed goal to remove it across the guide.</p>
+<p><b>Late</b> includes optional holds and assumes all listed goals are done. Late game hides progression checklists and their filters. Switch back to Early to see your saved checkmarks. The highlighted column sets the action. Keep extra for unfinished goals. Both columns count individual units. Gear and ammunition reserves apply only to loadouts you use.</p>
+<p><b>Keep</b> up to the target, then follow the surplus action. Learn new blueprints before selling duplicates. Use quest items for their objectives. Recycle at home when you need the parts. Sell for coins when you have enough materials.</p>
+<p>Reserves are recommendations. The Past projects filter shows optional holds for select trinkets and event items. These are precautions based on ended projects. Uncheck Protect to release an item. Each hold sets a minimum for both stages. Optional furniture, repeat crafts, extra rooms and historic project costs are excluded from active goals. Check live objectives before clearing rare items. Stars and progress are saved in this browser when available.</p>
+<button id=restore>Restore all goals</button></details>
+<section><div class=bar><input id=q type=search placeholder="Search items…" aria-label="Search items"><button id=stage title="Switch between early and late game">Early game ⇄</button><select id=cat aria-label=Category><option value="">All categories</option></select><select id=go aria-label=Goal><option value="">All goals</option><option>Workshop</option><option>Scrappy</option><option>Quest</option><option>Outpost</option><option>Trophy Display</option><option>Past projects</option><option>Furniture</option></select></div>
+<div class=actions id=acts></div><nav aria-label="Jump to letter"></nav>
+<div class="hint muted"><span id=modeHint></span> <span id=status></span></div></section>
+<table><thead><tr><th>Item</th><th class=wide>Category</th><th>Action</th><th id=early>Early</th><th id=late>Late</th><th class=wide>Above target</th><th class=wide>Coins / ea</th></tr></thead><tbody></tbody></table>
+{{BASIC}}<footer class=muted>30 Dec 2026 · Unofficial guide. Icons © Embark Studios. Sources include <a href="https://arctracker.io/">ARC Tracker</a> and the <a href="https://arcraiders.wiki/wiki/Loot">ARC Raiders Wiki</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, adapted) · <span id=links></span></footer></main>
+<script>{{guide.js}}</script><script>{{setup.js}}</script><span hidden id="app-end"></span></html>
