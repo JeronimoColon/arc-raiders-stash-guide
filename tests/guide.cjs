@@ -25,5 +25,15 @@ q.value='';act='All'
 let tested=0
 for(let row of data){if(!Object.keys(row[9]).length)continue
 openName=q.value=row[0];render();assert(!body.innerHTML.includes('data-g='),row[0]);tested++}
+for(const mode of [false,true]){
+ late=mode
+ for(const row of data){
+  openName=q.value=row[0];render()
+  assert(row[11].length>8 && body.innerHTML.includes('Where to find it</strong>'+row[11]),row[0])
+ }
+}
+assert(data.find(r=>r[0]==='Rusted Gear')[11].includes('industrial drawers'))
+assert(data.find(r=>r[0]==='Wolfpack Blueprint')[11].includes('Night Raid'))
+console.log('Verified sourcing notes for all items in both stages')
 console.log('Checked',tested,'goal items and round-trip progress')
 `)

@@ -25,7 +25,7 @@ $('#modeHint').textContent=late?'Late game · Upgrade and quest costs excluded. 
 $('#early').className=late?'':'current'
 $('#late').className=late?'current':''
 let html='',count=0,letters={}
-data.forEach(([n,c,r,p,z,y,b,a,note,goals,f],i)=>{
+data.forEach(([n,c,r,p,z,y,b,a,note,goals,f,source],i)=>{
 let h=historyItems[n],hold=h&&!released.includes(n),base=b
 if(hold)b=Math.max(b,h[0])
 let gs=Object.entries(goals),early=b+gs.reduce((s,[g,v])=>s+(done.includes(g)?0:v),0),action=(late?b:early)?'Keep':c=='Blueprint'?'Use':a,star=stars.includes(n)
@@ -33,7 +33,7 @@ if(!norm(n).includes(norm(q.value))||cat.value&&c!=cat.value||go.value&&!(go.val
 count++;let l=norm(n)[0].toUpperCase();letters[l]??=i
 let opened=openName==n
 html+='<tr class="item '+(opened?'open':'')+'" id="r'+i+'" data-i="'+i+'" tabindex=0 aria-expanded="'+opened+'"><td><div class=identity><button class=star aria-label="Favorite '+n.replaceAll('"','')+'" aria-pressed="'+star+'">'+(star?'★':'☆')+'</button>'+tile(i)+'<span>'+n+'<span class=sub>'+c+'</span>'+(hold?'<span class=flag>Optional hold</span>':'')+'</span></div></td><td class=wide>'+c+'</td><td><span class="tag '+action+'">'+(c=='Blueprint'?'Learn':action)+'</span></td>'+[early,b].map((v,j)=>'<td class="'+(j==+late?'current':v?'num':'zero')+'">'+v+'</td>').join('')+'<td class=wide>'+(c=='Blueprint'?'Sell duplicates':a)+'</td><td class=wide>'+(p||'—')+'</td></tr>'
-if(opened)html+='<tr class=panel><td colspan=7>'+tile(i)+'<b>'+c+(r?' · '+r:'')+' · '+(p?p+' coins each':'Price unavailable')+(z?' · Stack '+z:'')+'</b><br>'+(late?'Late':'Early')+' game target <b>'+(late?b:early)+'</b> · Everyday reserve <b>'+base+'</b> · Surplus <b>'+(c=='Blueprint'?'Sell duplicates':a)+'</b> · '+(late&&c=='Quest item'?'No quest reserve needed in this view.':note)+(h?'<label class=guard><input type=checkbox data-hold="'+i+'" '+(hold?'checked':'')+'> Protect '+h[0]+' · '+h[1]+' (ended)</label>':'')+(y?'<br>Recycles into '+y:'')+(!late&&gs.length?'<br><b>Goals</b> · Check when complete<br>'+gs.map(([g,v],j)=>'<label><input type=checkbox data-g="'+j+'" data-i="'+i+'" '+(done.includes(g)?'checked':'')+'>'+g+' × '+v+'</label>').join(''):'')+(f.length?'<br><b>Optional furniture</b> · '+f.map(([name,v])=>name+' × '+v).join(' · '):'')+'</td></tr>'
+if(opened)html+='<tr class=panel><td colspan=7>'+tile(i)+'<b>'+c+(r?' · '+r:'')+' · '+(p?p+' coins each':'Price unavailable')+(z?' · Stack '+z:'')+'</b><div class=source><strong>Where to find it</strong>'+source+'</div>'+(late?'Late':'Early')+' game target <b>'+(late?b:early)+'</b> · Everyday reserve <b>'+base+'</b> · Surplus <b>'+(c=='Blueprint'?'Sell duplicates':a)+'</b> · '+(late&&c=='Quest item'?'No quest reserve needed in this view.':note)+(h?'<label class=guard><input type=checkbox data-hold="'+i+'" '+(hold?'checked':'')+'> Protect '+h[0]+' · '+h[1]+' (ended)</label>':'')+(y?'<br>Recycles into '+y:'')+(!late&&gs.length?'<br><b>Goals</b> · Check when complete<br>'+gs.map(([g,v],j)=>'<label><input type=checkbox data-g="'+j+'" data-i="'+i+'" '+(done.includes(g)?'checked':'')+'>'+g+' × '+v+'</label>').join(''):'')+(f.length?'<br><b>Optional furniture</b> · '+f.map(([name,v])=>name+' × '+v).join(' · '):'')+'</td></tr>'
 })
 body.innerHTML=html||'<tr><td colspan=7>No matches. Try clearing the filters.</td></tr>'
 $('#acts').innerHTML=['All','Keep','Recycle','Sell','Use','★','Reset'].map(x=>'<button class="'+(x==act?'on':'')+'" aria-label="'+(x=='★'?'Favorites':x)+'">'+x+'</button>').join('')+'<span id=total>'+count+' / '+data.length+'</span>'

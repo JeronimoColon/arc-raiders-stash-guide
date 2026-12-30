@@ -32,3 +32,6 @@ main{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 #loadUpdate{background:#ffe083;color:#16212a;font-weight:bold}
 #updateResult{width:100%;line-height:1.4}
 #updateResult:empty{display:none}
+
+.panel .source{clear:both;margin:10px 0;padding:8px 12px;border-left:3px solid #77e3ba;background:#122126;line-height:1.5;text-align:left}
+.panel .source strong{display:block;color:#83eac4;margin-bottom:3px}
