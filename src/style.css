@@ -24,3 +24,11 @@ main>details,main>section,main>table{display:none}
 #progressFile{position:absolute;opacity:0;width:1px;height:1px;padding:0}
 main{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 @media(max-width:700px){header{margin-bottom:8px}header h1{margin-bottom:0}#setup{font-size:14px}header small{font-size:10px}#offlineStatus{font-size:11px}select{font-size:16px}}
+
+#updates{display:none}
+.ready #updates{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:0 0 12px;color:#bfd0d7;font-size:14px}
+#release{color:#fff}
+#updates button{min-height:40px;font-size:14px}
+#loadUpdate{background:#ffe083;color:#16212a;font-weight:bold}
+#updateResult{width:100%;line-height:1.4}
+#updateResult:empty{display:none}

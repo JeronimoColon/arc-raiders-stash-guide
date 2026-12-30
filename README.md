@@ -8,6 +8,8 @@ Open the published site in Safari, choose **Share → Add to Home Screen**, and 
 
 Progress is local to each installation. When moving to another host, open **iPhone setup & progress backup** in the old app, export progress, then import that JSON in the new installation. Import replaces the destination's current progress after confirmation. Keep the original until you verify the transfer. Never commit a progress export.
 
+The version under the title identifies the running app. **Check for updates** compares its build with the live site. When **Load update** appears, tap it to switch versions without clearing local progress.
+
 ## Development
 
 Use Python 3.9+ and Node.js 20+ from the repository root. No package installation is needed.
@@ -21,7 +23,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 Visit http://localhost:8000/ and check offline readiness. Use HTTPS on remote hosts. If a previous service worker is active, reload again to pick up the new version.
 
-Edit the source in `src/`. The catalog is in `items.json`, historical optional holds are in `holds.json`, and embedded icon identifiers correspond to the numbered rules in `icons.css`. Only accept trusted data because these files are compiled directly into the app. The build produces a static fallback and embeds the interactive guide in the worker. Rebuild and commit `docs/` alongside source changes.
+Bump `release` in `build.py` for each published version. The build generates `docs/version.json` with that version and a content hash. Edit the source in `src/`. The catalog is in `items.json`, historical optional holds are in `holds.json`, and embedded icon identifiers correspond to the numbered rules in `icons.css`. Only accept trusted data because these files are compiled directly into the app. The build produces a static fallback and embeds the interactive guide in the worker. Rebuild and commit `docs/` alongside source changes.
 
 ## GitHub Pages
 

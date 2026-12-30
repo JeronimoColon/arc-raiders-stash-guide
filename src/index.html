@@ -3,7 +3,9 @@
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="icon" href="./icon-192.png"><title>ARC Raiders • Stash guide</title>
 <style>{{style.css}}</style>
 <main><header><div><small><i></i>ARC RAIDERS / FIELD REFERENCE</small><h1>Stash guide</h1></div><button id="offlineStatus" aria-live="polite" aria-controls="setup" onclick="document.getElementById('setup').open=!document.getElementById('setup').open">Checking offline copy…</button></header>
-<details id="setup"><summary>iPhone setup &amp; progress backup · R2</summary>
+<div id="updates"><span>Version <b id="release">{{VERSION}}</b></span><button id="checkUpdate">Check for updates</button><button id="loadUpdate" hidden>Load update</button>
+<div id="updateResult" role="status"></div></div>
+<details id="setup"><summary>iPhone setup &amp; progress backup</summary>
 <p>In Safari, tap Share → Add to Home Screen. Turn on Open as Web App if shown and tap Add. Open Stash Guide from your Home Screen while online. Wait for <b>✓ Offline ready</b> in that window before going offline.</p>
 <p id="offlineInfo" role="status">Checking the app and all embedded icons…</p><button hidden id="retryCache">Retry offline setup</button>
 <p>Progress stays on this device. If your Home Screen app starts fresh, export your progress from the original browser and import it here. Keep a backup before clearing website data.</p>

@@ -22,7 +22,7 @@ async function verify(){
  info.textContent='The installed app served the complete guide and embedded icons. Search, filters, favorites and progress work offline. External links need internet.'
 }
 async function start(){
- if(busy)return
+ if(busy||!load.hidden)return
  busy=true;retry.hidden=true
  let phase='Browser check'
  status.className='';status.textContent='Checking offline copy…'
@@ -35,6 +35,7 @@ async function start(){
   const deadline=Date.now()+30000
   let last
   while(Date.now()<deadline){
+    if(!load.hidden)return
     if(sw.controller&&await version(sw.controller)===build){phase='Offline test';await verify();return}
     const worker=reg.installing||reg.waiting||reg.active
     if(worker)last=worker
@@ -50,15 +51,58 @@ async function start(){
   throw Error('Last worker state: '+(last?.state||'none')+'. Close and reopen the app while online.')
  }catch(err){
   status.textContent='Offline setup incomplete';retry.hidden=false
-  info.textContent=phase+' · '+err.name+' · '+err.message+' [R2]. Tap Retry while online. Your saved progress stays in place.'
+  info.textContent=phase+' · '+err.name+' · '+err.message+'. Tap Retry while online. Your saved progress stays in place.'
  }finally{busy=false}
+}
+const check=document.querySelector('#checkUpdate'),load=document.querySelector('#loadUpdate')
+const result=document.querySelector('#updateResult')
+let latest
+function offerUpdate(id){
+ load.hidden=false
+ check.hidden=true
+ status.textContent='Update ready'
+ status.className=''
+ retry.hidden=true
+ result.textContent=(latest?.build===id?'Version '+latest.version:'A new version')+' is ready to load.'
+ info.textContent='Tap Load update above to refresh the guide. Your saved progress stays in place.'
+}
+load.onclick=()=>location.reload()
+check.onclick=async()=>{
+ check.disabled=true
+ result.textContent='Checking for updates…'
+ try{
+  const response=await limit(fetch('./version.json?t='+Date.now(),{cache:'no-store'}).then(r=>{
+   if(!r.ok)throw Error()
+   return r.json()
+  }),15000,'Version check')
+  if(!/^\d+\.\d+\.\d+$/.test(response.version)||!/^[a-f0-9]{12}$/.test(response.build))throw Error()
+  latest=response
+  if(!load.hidden)return
+  if(latest.build===build){
+   result.textContent='You’re up to date. Checked at '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+'.'
+   return
+  }
+  result.textContent='Version '+latest.version+' is available. Downloading…'
+  if(!sw){result.textContent='Version '+latest.version+' is available. Refresh in Safari to update.';return}
+  const reg=await sw.getRegistration()
+  await limit(reg?reg.update():sw.register('./sw.js',{scope:'./',updateViaCache:'none'}),90000,'Update')
+  const end=Date.now()+30000
+  while(load.hidden&&Date.now()<end){
+   const id=sw.controller&&await version(sw.controller)
+   if(id&&id!==build){offerUpdate(id);return}
+   await delay(350)
+  }
+  if(load.hidden)result.textContent='Version '+latest.version+' is available. Try again in a minute while the site finishes updating.'
+ }catch{
+  if(load.hidden)result.textContent=navigator.onLine?'Couldn’t check for updates. Check your connection and try again.':'You’re offline. Reconnect to check for updates.'
+ }finally{check.disabled=false}
 }
 retry.onclick=start
 if(sw)sw.addEventListener('controllerchange',async()=>{
- if(!busy&&sw.controller){
-  const v=await version(sw.controller)
-  if(v&&v!==build){status.textContent='Update ready';retry.hidden=false;retry.textContent='Load update';retry.onclick=()=>location.reload();info.textContent='Reopen the guide to use the latest offline version.'}
-  else start()
+ if(sw.controller){
+  const id=await version(sw.controller)
+  if(id&&id!==build)offerUpdate(id)
+  else if(!busy)start()
  }
 })
 window.addEventListener('online',start)

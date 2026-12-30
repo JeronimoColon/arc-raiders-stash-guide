@@ -26,7 +26,8 @@ for i,(n,c,r,price,z,y,res,action,note,goals,f) in enumerate(d):
  rows.append(f'<tr{anchor}><td><div class=identity><span class="tile {"bp" if bp else r}"><span class="art ic{pic}"></span>{tag}</span><span>{html.escape(n)}<span class=cat>{c}</span></span></div></td><td>{early}</td><td>{late}</td><td><span class="tag {action}">{action}</span></td></tr>')
 basic='<div id=basic><p><b>Quick reference · 600 items</b><br>Keep the quantity in your stage column. The last column applies to extras. Learn each blueprint before selling duplicates. Early includes all goals. Both include optional holds.</p><p>For search, filters and saved progress, <a href="./">open the interactive guide in Safari</a>.</p>'+''.join(f'<a href="#jump{l}">{l}</a>' for l in letters)+'<table><thead><tr><th>Item</th><th>Early</th><th>Late</th><th>Extras</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
 
-s=read('index.html')
+release='2.1.0'
+s=read('index.html').replace('{{VERSION}}',release)
 for f in ['style.css','guide.js','setup.js']:
     s=s.replace('{{'+f+'}}',read(f))
 s=s.replace('{{ICONS}}',read('icons.css')).replace('{{BASIC}}',basic)
@@ -39,6 +40,7 @@ for name in ['manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-
 w=read('worker.js')
 v=hashlib.sha256((s+w+json.dumps(files)).encode()).hexdigest()[:12]
 s=s.replace('BUILD',v)
+(out/'version.json').write_text(json.dumps(dict(version=release,build=v))+'\n',encoding='utf8')
 (out/'index.html').write_text(s,encoding='utf8')
 (out/'sw.js').write_text(w.replace('BUILD',v).replace('STATIC_FILES',json.dumps(files)).replace('GUIDE_HTML',json.dumps(s)),encoding='utf8')
 (out/'.nojekyll').touch()

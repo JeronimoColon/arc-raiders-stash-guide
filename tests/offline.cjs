@@ -26,6 +26,11 @@ async function check(prefix) {
     assert.equal(await (await request(path)).text(),html)
   }
   const build=html.match(/name="stash-build" content="([^"]+)"/)[1]
+  const release=JSON.parse(fs.readFileSync('docs/version.json','utf8'))
+  assert.equal(release.build,build)
+  assert.match(release.version,/^\d+\.\d+\.\d+$/)
+  assert(html.includes('id="release">'+release.version+'</b>'))
+  assert.equal(request('version.json?t=123','same-origin'),undefined)
   const probe=await request('?stash-check='+build,'same-origin')
   assert.equal(probe.headers.get('X-Stash-Build'),build)
   assert.equal(await probe.text(),html)
