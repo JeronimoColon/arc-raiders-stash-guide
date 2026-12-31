@@ -1,0 +1,146 @@
+{
+  "Anvil": [
+    "2× Heavy Gun Parts 1× Advanced Mechanical Components",
+    "2× Heavy Gun Parts 2× Advanced Mechanical Components",
+    "3× Heavy Gun Parts 2× Advanced Mechanical Components",
+    "3× Heavy Gun Parts 3× Advanced Mechanical Components"
+  ],
+  "Aphelion": [
+    "2× Magnetic Accelerator 1× Complex Gun Parts"
+  ],
+  "Arpeggio": [
+    "2× Simple Gun Parts 2× Mechanical Components",
+    "3× Simple Gun Parts 3× Mechanical Components",
+    "4× Simple Gun Parts 4× Mechanical Components",
+    "5× Simple Gun Parts 5× Mechanical Components"
+  ],
+  "Bantam": [
+    "2× Simple Gun Parts 1× Mechanical Components",
+    "2× Simple Gun Parts 2× Mechanical Components",
+    "3× Simple Gun Parts 2× Mechanical Components",
+    "4× Simple Gun Parts 4× Mechanical Components"
+  ],
+  "Bettina": [
+    "1× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 3× Heavy Gun Parts",
+    "3× Advanced Mechanical Components 3× Heavy Gun Parts"
+  ],
+  "Bobcat": [
+    "2× Advanced Mechanical Components 2× Light Gun Parts",
+    "3× Advanced Mechanical Components 3× Light Gun Parts",
+    "4× Advanced Mechanical Components 4× Light Gun Parts",
+    "5× Advanced Mechanical Components 4× Light Gun Parts"
+  ],
+  "Burletta": [
+    "1× Mechanical Components 2× Simple Gun Parts",
+    "2× Mechanical Components 2× Simple Gun Parts",
+    "3× Mechanical Components 3× Simple Gun Parts",
+    "4× Mechanical Components 4× Simple Gun Parts"
+  ],
+  "Canto": [
+    "1× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 3× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts"
+  ],
+  "Dolabra": [
+    "2× Magnetic Accelerator"
+  ],
+  "Equalizer": [
+    "2× Magnetic Accelerator 1× Complex Gun Parts"
+  ],
+  "Ferro": [
+    "2× Metal Parts 1× Rubber Parts",
+    "4× Metal Parts 3× Rubber Parts",
+    "6× Metal Parts 1× Simple Gun Parts",
+    "1× Mechanical Components 2× Simple Gun Parts"
+  ],
+  "Hairpin": [
+    "2× Metal Parts 1× Rubber Parts",
+    "4× Metal Parts 3× Rubber Parts",
+    "6× Metal Parts 1× Simple Gun Parts",
+    "1× Mechanical Components 2× Simple Gun Parts"
+  ],
+  "Hullcracker": [
+    "2× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 3× Heavy Gun Parts",
+    "3× Advanced Mechanical Components 4× Heavy Gun Parts",
+    "4× Advanced Mechanical Components 5× Heavy Gun Parts"
+  ],
+  "Il Toro": [
+    "2× Mechanical Components 2× Simple Gun Parts",
+    "3× Mechanical Components 3× Simple Gun Parts",
+    "4× Mechanical Components 4× Simple Gun Parts",
+    "5× Mechanical Components 5× Simple Gun Parts"
+  ],
+  "Jupiter": [
+    "2× Magnetic Accelerator 1× Complex Gun Parts"
+  ],
+  "Kettle": [
+    "3× Metal Parts 2× Rubber Parts",
+    "6× Metal Parts 6× Rubber Parts",
+    "12× Metal Parts 1× Simple Gun Parts",
+    "2× Mechanical Components 2× Simple Gun Parts"
+  ],
+  "Osprey": [
+    "1× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 3× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts"
+  ],
+  "Rascal": [
+    "1× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 3× Heavy Gun Parts",
+    "3× Advanced Mechanical Components 3× Heavy Gun Parts"
+  ],
+  "Rattler": [
+    "8× Metal Parts",
+    "12× Metal Parts",
+    "3× Mechanical Components 1× Simple Gun Parts",
+    "4× Mechanical Components 2× Simple Gun Parts"
+  ],
+  "Renegade": [
+    "1× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 3× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts"
+  ],
+  "Stiletto": [
+    "2× Simple Gun Parts 1× Mechanical Components",
+    "2× Simple Gun Parts 2× Mechanical Components",
+    "3× Simple Gun Parts 3× Mechanical Components",
+    "4× Simple Gun Parts 4× Mechanical Components"
+  ],
+  "Stitcher": [
+    "3× Metal Parts 2× Rubber Parts",
+    "6× Metal Parts 6× Rubber Parts",
+    "12× Metal Parts 1× Simple Gun Parts",
+    "2× Mechanical Components 2× Simple Gun Parts"
+  ],
+  "Tempest": [
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts",
+    "4× Advanced Mechanical Components 4× Medium Gun Parts",
+    "5× Advanced Mechanical Components 4× Medium Gun Parts"
+  ],
+  "Torrente": [
+    "1× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 3× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts"
+  ],
+  "Venator": [
+    "1× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 2× Medium Gun Parts",
+    "2× Advanced Mechanical Components 3× Medium Gun Parts",
+    "3× Advanced Mechanical Components 3× Medium Gun Parts"
+  ],
+  "Vulcano": [
+    "2× Advanced Mechanical Components 2× Heavy Gun Parts",
+    "2× Advanced Mechanical Components 3× Heavy Gun Parts",
+    "3× Advanced Mechanical Components 4× Heavy Gun Parts",
+    "4× Advanced Mechanical Components 5× Heavy Gun Parts"
+  ]
+}

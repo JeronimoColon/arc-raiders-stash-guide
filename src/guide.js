@@ -19,6 +19,26 @@ const tile=i=>{
 let [n,c,r]=data[i],bp=c=='Blueprint',j=bp?data.findIndex(t=>t[0]==n.slice(0,-10)):i
 return '<span class="tile '+(bp?'bp':r)+'"><span class="art ic'+ids[j]+'"></span>'+(bp?'<span class="art badge ic'+ids[i]+'"></span>':'')+'</span>'
 }
+const reverse={{REVERSE}}
+function keepTarget(i){
+ const [n,,,,,,reserve,,,goals]=data[i]
+ const hold=released.includes(n)?0:(historyItems[n]?.[0]||0)
+ const base=Math.max(reserve,hold)
+ const early=base+Object.entries(goals).reduce((sum,[g,num])=>sum+(done.includes(g)?0:num),0)
+ return {base,early,target:late?base:early}
+}
+function recyclingSources(i){
+ const entries=reverse[i]
+ if(!entries.length)return ''
+ const parts=entries.map(([id,amounts])=>{
+  const name=data[id][0],keep=keepTarget(id).target
+  const yields=amounts.length===1?'×'+amounts[0]:amounts.map((num,k)=>num?'<span>'+['I','II','III','IV'][k]+' ×'+num+'</span>':'').filter(Boolean).join(' ')
+  const reserve=keep?'Keep '+keep+(data[id][1]==='Weapon'?' total':''):'No reserve'
+  return '<div class="yieldRow" data-source="'+id+'">'+tile(id)+'<span>'+name+'<small>'+reserve+'</small></span><b>'+yields+'</b></div>'
+ })
+ const rest=parts.length>3?'<details><summary>Show '+(parts.length-3)+' more</summary>'+parts.slice(3).join('')+'</details>':''
+ return '<div class="reverse"><strong>Recycle to get '+data[i][0]+'</strong><div class="muted">Yield per item in Speranza. Use only extras.</div>'+parts.slice(0,3).join('')+rest+'</div>'
+}
 let released=[]
 try{released=JSON.parse(localStorage.arcStashReleased||'[]')}catch{}
 let late=false,act='All',openName='',done=[],stars=[]
@@ -39,14 +59,14 @@ $('#early').className=late?'':'current'
 $('#late').className=late?'current':''
 let html='',count=0,letters={}
 data.forEach(([n,c,r,p,z,y,b,a,note,goals,f,source,targets],i)=>{
-let h=historyItems[n],hold=h&&!released.includes(n),base=b
-if(hold)b=Math.max(b,h[0])
-let gs=Object.entries(goals),early=b+gs.reduce((s,[g,v])=>s+(done.includes(g)?0:v),0),action=(late?b:early)?'Keep':c=='Blueprint'?'Use':a,star=stars.includes(n)
+let h=historyItems[n],hold=h&&!released.includes(n)
+const {base:minimum,early,target}=keepTarget(i),base=b
+let gs=Object.entries(goals),action=target?'Keep':c=='Blueprint'?'Use':a,star=stars.includes(n)
 if(!norm(n).includes(norm(q.value))||cat.value&&c!=cat.value||go.value&&!(go.value=='Past projects'?!!h:go.value=='Furniture'?f.length:gs.some(([g])=>group(g)==go.value))||act!='All'&&!(act=='★'?star:act==action))return
 count++;let l=norm(n)[0].toUpperCase();letters[l]??=i
 let opened=openName==n
-html+='<tr class="item '+(opened?'open':'')+'" id="r'+i+'" data-i="'+i+'" tabindex=0 aria-expanded="'+opened+'"><td><div class=identity><button class=star aria-label="Favorite '+n.replaceAll('"','')+'" aria-pressed="'+star+'">'+(star?'★':'☆')+'</button>'+tile(i)+'<span>'+n+'<span class=sub>'+c+'</span>'+(hold?'<span class=flag>Optional hold</span>':'')+'</span></div></td><td class=wide>'+c+'</td><td><span class="tag '+action+'">'+(c=='Blueprint'?'Learn':action)+'</span></td>'+[early,b].map((v,j)=>'<td class="'+(j==+late?'current':v?'num':'zero')+'">'+v+'</td>').join('')+'<td class=wide>'+(c=='Blueprint'?'Sell duplicates':a)+'</td><td class=wide>'+(p||'—')+'</td></tr>'
-if(opened)html+='<tr class=panel><td colspan=7>'+tile(i)+'<b>'+c+(r?' · '+r:'')+' · '+(p?p+' coins each':'Price unavailable')+(z?' · Stack '+z:'')+'</b>'+whereToFind(source,targets)+(late?'Late':'Early')+' game target <b>'+(late?b:early)+'</b> · Everyday reserve <b>'+base+'</b> · Surplus <b>'+(c=='Blueprint'?'Sell duplicates':a)+'</b> · '+(late&&c=='Quest item'?'No quest reserve needed in this view.':note)+(h?'<label class=guard><input type=checkbox data-hold="'+i+'" '+(hold?'checked':'')+'> Protect '+h[0]+' · '+h[1]+' (ended)</label>':'')+(y?'<br>Recycles into '+y:'')+(!late&&gs.length?'<br><b>Goals</b> · Check when complete<br>'+gs.map(([g,v],j)=>'<label><input type=checkbox data-g="'+j+'" data-i="'+i+'" '+(done.includes(g)?'checked':'')+'>'+g+' × '+v+'</label>').join(''):'')+(f.length?'<br><b>Optional furniture</b> · '+f.map(([name,v])=>name+' × '+v).join(' · '):'')+'</td></tr>'
+html+='<tr class="item '+(opened?'open':'')+'" id="r'+i+'" data-i="'+i+'" tabindex=0 aria-expanded="'+opened+'"><td><div class=identity><button class=star aria-label="Favorite '+n.replaceAll('"','')+'" aria-pressed="'+star+'">'+(star?'★':'☆')+'</button>'+tile(i)+'<span>'+n+'<span class=sub>'+c+'</span>'+(hold?'<span class=flag>Optional hold</span>':'')+'</span></div></td><td class=wide>'+c+'</td><td><span class="tag '+action+'">'+(c=='Blueprint'?'Learn':action)+'</span></td>'+[early,minimum].map((v,j)=>'<td class="'+(j==+late?'current':v?'num':'zero')+'">'+v+'</td>').join('')+'<td class=wide>'+(c=='Blueprint'?'Sell duplicates':a)+'</td><td class=wide>'+(p||'—')+'</td></tr>'
+if(opened)html+='<tr class=panel><td colspan=7>'+tile(i)+'<b>'+c+(r?' · '+r:'')+' · '+(p?p+' coins each':'Price unavailable')+(z?' · Stack '+z:'')+'</b>'+recyclingSources(i)+whereToFind(source,targets)+(late?'Late':'Early')+' game target <b>'+target+'</b> · Everyday reserve <b>'+base+'</b> · Surplus <b>'+(c=='Blueprint'?'Sell duplicates':a)+'</b> · '+(late&&c=='Quest item'?'No quest reserve needed in this view.':note)+(h?'<label class=guard><input type=checkbox data-hold="'+i+'" '+(hold?'checked':'')+'> Protect '+h[0]+' · '+h[1]+' (ended)</label>':'')+(y?'<br>Recycles into '+y:'')+(!late&&gs.length?'<br><b>Goals</b> · Check when complete<br>'+gs.map(([g,v],j)=>'<label><input type=checkbox data-g="'+j+'" data-i="'+i+'" '+(done.includes(g)?'checked':'')+'>'+g+' × '+v+'</label>').join(''):'')+(f.length?'<br><b>Optional furniture</b> · '+f.map(([name,v])=>name+' × '+v).join(' · '):'')+'</td></tr>'
 })
 body.innerHTML=html||'<tr><td colspan=7>No matches. Try clearing the filters.</td></tr>'
 $('#acts').innerHTML=['All','Keep','Recycle','Sell','Use','★','Reset'].map(x=>'<button class="'+(x==act?'on':'')+'" aria-label="'+(x=='★'?'Favorites':x)+'">'+x+'</button>').join('')+'<span id=total>'+count+' / '+data.length+'</span>'

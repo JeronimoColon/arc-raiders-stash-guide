@@ -40,12 +40,33 @@ for i,(n,c,r,price,z,y,res,action,note,goals,f,source,targets) in enumerate(d):
  rows.append(f'<tr{anchor}><td><div class=identity><span class="tile {"bp" if bp else r}"><span class="art ic{pic}"></span>{tag}</span><span>{html.escape(n)}<span class=cat>{c}</span></span></div></td><td>{early}</td><td>{late}</td><td><span class="tag {action}">{action}</span></td></tr>')
 basic='<div id=basic><p><b>Quick reference · 600 items</b><br>Keep the quantity in your stage column. The last column applies to extras. Learn each blueprint before selling duplicates. Early includes all goals. Both include optional holds.</p><p>For search, filters and saved progress, <a href="./">open the interactive guide in Safari</a>.</p>'+''.join(f'<a href="#jump{l}">{l}</a>' for l in letters)+'<table><thead><tr><th>Item</th><th>Early</th><th>Late</th><th>Extras</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'
 
-release='2.3.0'
+# Use the same Speranza recycling recipes for both lookup directions.
+weapons = json.loads(read('weapon-yields.json'))
+assert set(weapons) == {r['name'] for r in items if r['category']=='Weapon'}
+reverse = [[] for _ in names]
+for i, row in enumerate(d):
+    variants = weapons.get(row[0], [row[5]] if row[5] else [])
+    if not variants:
+        continue
+    assert len(variants) in (1,4)
+    outputs = {}
+    for level, recipe in enumerate(variants):
+        for part in re.split(r' (?=\d+× )', recipe):
+            quantity, target = part.split('× ')
+            assert target in names and int(quantity)>0 and target != row[0], part
+            amounts = outputs.setdefault(target, [0]*len(variants))
+            assert not amounts[level], (row[0],target)
+            amounts[level] = int(quantity)
+    for target, amounts in outputs.items():
+        reverse[names.index(target)].append([i, amounts])
+    row[5] = variants[0] if len(variants)==1 else '<br>'.join(
+        tier+' · '+recipe for tier,recipe in zip(('I','II','III','IV'),variants))
+release='2.4.0'
 s=read('index.html').replace('{{VERSION}}',release)
 for f in ['style.css','guide.js','setup.js']:
     s=s.replace('{{'+f+'}}',read(f))
 s=s.replace('{{ICONS}}',read('icons.css')).replace('{{BASIC}}',basic)
-for tag,value in [('DATA',d),('IDS',ids),('HOLDS',hist)]:
+for tag,value in [('DATA',d),('IDS',ids),('HOLDS',hist),('REVERSE',reverse)]:
     s=s.replace('{{'+tag+'}}',json.dumps(value).replace('<',r'\u003c'))
 files={}
 for name in ['manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png']:

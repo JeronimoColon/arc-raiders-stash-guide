@@ -35,6 +35,34 @@ for(const mode of [false,true]){
   for(const list of Object.values(row[12]))for(const target of list)assert(body.innerHTML.includes(target),row[0])
  }
 }
+// Verify each forward yield against the reverse list, including missing weapon tiers.
+const byName=new Map(data.map((row,i)=>[row[0],i]))
+const expected=data.map(()=>[])
+for(const [id,row] of data.entries()){
+ if(!row[5])continue
+ const levels=row[5].split('<br>')
+ levels.forEach((level,k)=>{
+  const recipe=level.split(' · ').pop()
+  for(const part of recipe.split(/ (?=[0-9]+× )/)){
+   const [qty,name]=part.split('× ')
+   const list=expected[byName.get(name)]
+   if(!list.length || list.at(-1)[0]!==id)list.push([id,Array(levels.length).fill(0)])
+   list.at(-1)[1][k]=Number(qty)
+  }
+ })
+}
+assert.deepEqual(reverse,expected)
+assert.equal(reverse.filter(list=>list.length).length,48)
+const getYield=(name,src)=>reverse[byName.get(name)].find(([id])=>id===byName.get(src))[1]
+assert.deepEqual(getYield('Mechanical Components','Rusted Gear'),[2])
+assert.deepEqual(getYield('Metal Parts','Rusted Gear'),[4])
+assert.deepEqual(getYield('Metal Parts','Ferro'),[2,4,6,0])
+assert.deepEqual(getYield('Simple Gun Parts','Bantam'),[2,2,3,4])
+late=false;done=[]
+assert.equal(keepTarget(byName.get('Rusted Gear')).target,3)
+done=['Gunsmith 3']
+assert.equal(keepTarget(byName.get('Rusted Gear')).target,0)
+console.log('Verified all reverse recycling yields and reserve changes')
 const lootFor=name=>data.find(r=>r[0]===name)[12]
 assert(lootFor('Bastion Cell').arc.includes('Bastion'))
 assert(lootFor('Adrenaline Shot').search.includes('Medical Lockers'))
